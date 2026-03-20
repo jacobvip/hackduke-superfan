@@ -1,0 +1,5 @@
+{
+  "_comment": "Personality traits and catchphrases for this character. These arrays are injected directly into AI prompts. Keep traits to 1-3 words each. Keep catchphrases to 3-8 words each. These should match what you wrote in soul.md.",
+  "personality_traits": [],
+  "catchphrases": []
+}

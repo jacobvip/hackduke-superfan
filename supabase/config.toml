@@ -1,0 +1,37 @@
+project_id = "digiciqsgpwhsvarbugk"
+
+[functions.get-school-info]
+verify_jwt = false
+
+[functions.perplexity-fetch-stories]
+verify_jwt = false
+
+[functions.create-script-plan]
+verify_jwt = false
+
+[functions.generate-base-image]
+verify_jwt = false
+
+[functions.enqueue-generation]
+verify_jwt = false
+
+[functions.upload-seed-image]
+verify_jwt = false
+
+[functions.generate-veo-video]
+verify_jwt = false
+
+[functions.poll-veo-status]
+verify_jwt = false
+
+[functions.advance-scene]
+verify_jwt = false
+
+[functions.redo-scene]
+verify_jwt = false
+
+[functions.stitch-scenes]
+verify_jwt = false
+
+[functions.story-ideas]
+verify_jwt = false
