@@ -2,6 +2,8 @@
 
 Characters are the heart of the Superfan platform. Each character is a fictional superfan persona that drives how AI-generated sports content looks, sounds, and feels — across videos, social posts, chatbots, audio, and every other fan engagement vertical. When a user selects a character and a sports story, the system uses the character's definition files to generate content that feels authentic to that character.
 
+The starter character is **Trent Pole** — a Duke basketball super fan who got fully camerooned through K-Ville tenting season. He survived six weeks of 3am siren checks in January, passed the basketball trivia placement test cold, and came out the other side permanently changed. His character files demonstrate how to capture authentic fan culture — the rituals, the language, the earned loyalty — in a way that AI can reproduce consistently. Use him as your base, take him in a new direction, or build an entirely new character.
+
 > **Disclaimer:** All characters in this project are fictional fan personas created for a student hackathon. They are not affiliated with, endorsed by, or representative of any university, athletic program, or real person.
 
 ## How Characters Work
