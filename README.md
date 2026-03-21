@@ -12,7 +12,7 @@ Create AI-driven superfan characters that engage across every fan vertical — s
 
 VIP Play builds AI-powered fan experiences for sports. This challenge is the beginning of an open source project we intend to support and grow long after the event ends — and the beginning of a relationship with the builders who show up.
 
-See [CHALLENGE.md](CHALLENGE.md) for full challenge details, prize breakdowns, judging criteria, and submission requirements.
+See [!HACKDUKE-CHALLENGE-GUIDE.MD](!HACKDUKE-CHALLENGE-GUIDE.MD) for full challenge details, prize breakdowns, judging criteria, and submission requirements.
 
 ### The Starter Character — Trent Pole
 
@@ -103,7 +103,7 @@ hackduke-superfan/
 │   ├── trent-pole/          # Starter character: Duke superfan (camerooned)
 │   ├── cameron-phantom/     # Duke superfan (theatrical/mysterious)
 │   └── franklin-street-frank/ # UNC superfan
-├── CHALLENGE.md                # Full HackDuke challenge rules & info
+├── !HACKDUKE-CHALLENGE-GUIDE.MD  # Full HackDuke challenge rules & info
 ├── docs/
 │   ├── technical-amplifications.md  # Ideas for scaling the AI superfan
 │   └── research-duke-fan-networks-and-community.md  # Duke culture research
