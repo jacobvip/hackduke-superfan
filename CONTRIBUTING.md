@@ -22,7 +22,7 @@ A complete character submission includes:
 
 ### 2. Improve Prompts & Workflows
 
-The quality of generated videos depends heavily on the prompts sent to GPT-4o (for scripts) and Veo3 (for video). If you have ideas for better prompts, scene structures, or content formulas:
+The quality of generated content depends heavily on the prompts sent to GPT-4o (for scripts) and the content generation engines. If you have ideas for better prompts, scene structures, or content formulas:
 
 - Look at existing character files for inspiration
 - Experiment with different prompt styles in your character definitions
@@ -80,10 +80,26 @@ As a contributor, you do not need to worry about:
 - **API keys and costs** — VIP Play covers all API usage (OpenAI, KIE.AI, ElevenLabs, etc.)
 - **Deployment and hosting** — The app is deployed and managed by project maintainers
 - **Edge function deployment** — Supabase Edge Functions are deployed separately
-- **Video generation infrastructure** — The video pipeline runs on managed services
+- **Content generation infrastructure** — The content pipeline runs on managed services
 - **Database administration** — Schema changes are reviewed and applied by maintainers
 
 Focus on what matters: characters, prompts, and features.
+
+## Community & What Winners Receive
+
+This project is more than a hackathon challenge — it is the start of an ongoing community.
+
+**All participants** are welcome in the Discord server where VIP Play and FuzeBox.ai team members are active. Find the invite link in our Discord or stop by the VIP Play table at HackDuke.
+
+**Winners of technical prizes** receive:
+
+- Membership in the VIP Play contributor community and Slack, with direct access to VIP Play, FuzeBox.ai, and Loop.tv team members
+- Enrollment in the **VIP Play & FuzeBox.ai mentorship program** — monthly team-mentor sessions focused on AI product development, agentic workflow architecture, or sports technology
+- Invitations to ongoing workshops and seminars with VIP Play, FuzeBox.ai, and guest experts
+- Priority consideration for internship and co-op opportunities at VIP Play and FuzeBox.ai
+- Their technical work featured in VIP Play and FuzeBox.ai communications, with full credit
+
+**After HackDuke:** The open source repo stays live and supported. Contributors are welcome to keep building — new characters, new features, new contributions are all welcome long after the event. The goal is a community-developed fan platform, not a one-weekend project.
 
 ## Code of Conduct
 

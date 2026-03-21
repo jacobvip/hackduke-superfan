@@ -1,6 +1,8 @@
 # Character Definitions Guide
 
-Characters are the heart of the Superfan Video Studio. Each character is a fictional superfan persona that drives how AI-generated sports videos look, sound, and feel. When a user selects a character and a sports story, the system uses the character's definition files to generate a script, create video scenes, and produce a final video that feels authentic to that character.
+Characters are the heart of the Superfan platform. Each character is a fictional superfan persona that drives how AI-generated sports content looks, sounds, and feels — across videos, social posts, chatbots, audio, and every other fan engagement vertical. When a user selects a character and a sports story, the system uses the character's definition files to generate content that feels authentic to that character.
+
+The starter character is **Trent Pole** — a Duke basketball super fan who got fully camerooned through K-Ville tenting season. He survived six weeks of 3am siren checks in January, passed the basketball trivia placement test cold, and came out the other side permanently changed. His character files demonstrate how to capture authentic fan culture — the rituals, the language, the earned loyalty — in a way that AI can reproduce consistently. Use him as your base, take him in a new direction, or build an entirely new character.
 
 > **Disclaimer:** All characters in this project are fictional fan personas created for a student hackathon. They are not affiliated with, endorsed by, or representative of any university, athletic program, or real person.
 
@@ -17,7 +19,7 @@ characters/
     traits.json        # Quick-reference personality data
 ```
 
-These files are injected into AI prompts at different stages of the video pipeline. The more specific and vivid your writing, the better the output.
+These files are injected into AI prompts at different stages of the content pipeline. The more specific and vivid your writing, the better the output.
 
 ## The Four Files
 
@@ -31,7 +33,7 @@ This is the character's identity document. It tells the AI _who_ this person is.
 - Speaking style and vocabulary
 - Emotional range and energy level
 
-The soul doc is used by the script generator (OpenAI GPT-4o) to write dialogue that sounds like this specific character, and by the video generator (Veo3) to create a consistent visual appearance.
+The soul doc is used by the script generator (OpenAI GPT-4o) to write dialogue that sounds like this specific character, and by the content generation engines to create a consistent identity across all formats.
 
 ### scene-rules.md — Scene Rules
 
@@ -62,12 +64,12 @@ The workflow doc helps the script generator pick the right angle for a story and
 A structured JSON file containing arrays of personality traits and signature catchphrases.
 
 **Controls:**
-- `personality_traits` — short descriptors used in video generation prompts (e.g., "theatrical", "intense", "trash-talking")
+- `personality_traits` — short descriptors used in content generation prompts (e.g., "theatrical", "intense", "trash-talking")
 - `catchphrases` — signature lines the character uses frequently, injected into scripts
 
 These are pulled directly into prompts as arrays, so keep them concise and punchy.
 
-## How Characters Flow Into the Video Pipeline
+## How Characters Flow Into the Content Pipeline
 
 ```
 1. User selects a character + sports story
@@ -87,7 +89,7 @@ These are pulled directly into prompts as arrays, so keep them concise and punch
 7. stitch-scenes combines all approved scenes into a final MP4
 ```
 
-At every stage, the character's definition files influence the output. The soul shapes the dialogue, the scene rules shape the visuals and pacing, the workflow shapes the editorial angle, and the traits provide quick-hit personality markers.
+At every stage, the character's definition files influence the output. The soul shapes the dialogue, the scene rules shape the visuals and pacing, the workflow shapes the editorial angle, and the traits provide quick-hit personality markers. This same character system powers all output formats — video, audio, chat, social media, and beyond.
 
 ## Creating a New Character
 
@@ -140,7 +142,7 @@ Pull your personality traits and catchphrases from soul.md into the structured J
 
 ### Step 7: Test it
 
-Create a video using your character and see how it feels. Iterate on the definition files based on the output. The most common issue is dialogue that doesn't sound distinct enough — make the soul doc more specific.
+Generate content using your character and see how it feels. Iterate on the definition files based on the output. The most common issue is dialogue that doesn't sound distinct enough — make the soul doc more specific.
 
 ## Tips for Writing Good Character Definitions
 
@@ -158,4 +160,4 @@ Create a video using your character and see how it feels. Iterate on the definit
 
 7. **Avoid real people.** Don't reference real coaches, players, or public figures by name. Create fictional superfan personas, not impersonations.
 
-8. **Have fun with it.** These are over-the-top fan characters for a hackathon project. Lean into the absurdity. The more personality you pack in, the better the videos will be.
+8. **Have fun with it.** These are over-the-top fan characters for a hackathon project. Lean into the absurdity. The more personality you pack in, the better the content will be.
