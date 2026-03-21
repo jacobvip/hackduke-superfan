@@ -94,23 +94,7 @@ This is the culture your character should understand, embody, and reflect. Not a
 
 This is deliberately open. The question is simple: what technology would give this character more reach, more authenticity, or more staying power?
 
-Some examples to spark thinking — suggestions, not requirements:
-
-- An agentic workflow that automatically generates content based on real sports news, triggered by a button or running on a schedule
-- A fine-tuned small language model trained on real fan discourse that gives the character an authentic, consistent voice — how a truly devoted fan talks after a big win, a tournament exit, or a major recruit commitment
-- A content intelligence system that surfaces what fans are actually discussing right now and feeds that context into the character's next output
-- A character consistency engine that keeps visual identity, voice, and personality locked across multiple generated scenes without manual intervention
-- An interactive chatbot experience where fans can actually talk to the character and get a response that sounds like him — not like a generic sports AI
-- A rap battle engine that lets the character trash talk rival fans in real time
-- Something built on top of the repo that we have not thought of yet
-
-The common thread is scalability and authenticity. Whatever you build should make this character more real and more present — beyond what any individual could produce by hand.
-
-### More ideas to consider
-
-These are starting points, not requirements. The character is the product — content formats are just delivery channels. Pick what excites you, combine ideas, or invent something entirely new.
-
-**K-ville Tenting Simulator** — K-ville's tenting tradition — with its Black/Blue/White phases, random line monitor checks, and grace rules — is one of the most gamifiable fan rituals in college sports. You could build a persistent multiplayer simulation tied to the real game calendar, where fans register a tent and must check in at random intervals or lose their spot. Trent Pole could narrate the experience with voice messages, taunting people who miss checks. The existing Supabase backend and ElevenLabs voice pipeline would support this without needing the video pipeline at all.
+**K-ville Tenting Simulator** — K-ville's tenting tradition — with its Black/Blue/White phases, random line monitor checks, and grace rules — is one of the most gamifiable fan rituals in college sports. You could build a persistent multiplayer simulation tied to the real game calendar, where fans register a tent and must check in at random intervals or lose their spot. Trent Pole could narrate the experience with voice messages, taunting people who miss checks.
 
 **Cheer Sheet Intelligence Engine** — Student fans research opposing players and distribute coordinated cheer sheets before games — it's one of the most distinctive traditions in college basketball. An AI-powered version could automatically research an upcoming opponent's roster (stats, social media, news) and generate an in-character cheer sheet with suggested chants, heckles, and trash talk. Output could be a printable PDF, audio narration, or shareable social cards. The existing `collect-rap-battle-ammo` edge function already does opponent research that could feed into this.
 
@@ -167,35 +151,11 @@ Technical amplification submissions are judged on automation and efficiency, int
 
 ---
 
-## What You Get Beyond the Prize Money
+## The Community
 
-The cash prizes are real, but they are the smallest part of what winners walk away with. We are offering what most hackathon sponsors do not — an ongoing relationship with professionals who are building this exact technology for a living.
+A Discord server will be made available to all participants and ongoing contributors. VIP Play and FuzeBox.ai team members are active there. Find the invite link at [github.com/jacobvip/hackduke-superfan](https://github.com/jacobvip/hackduke-superfan) or stop by our table at the event.
 
-### Mentorship Program
-
-Every technical category winner is enrolled in the VIP Play & FuzeBox.ai mentorship program. This is not a one-time call. It is a recurring commitment: monthly one-on-one or small-group sessions with a VIP Play or FuzeBox.ai team member, tailored to the winner's interests — AI product development, agentic workflow architecture, sports technology, go-to-market strategy, or whatever direction you want to take your work. These sessions continue for as long as you stay active and engaged.
-
-### Direct Access to Working Teams
-
-Winners join the VIP Play contributor Slack, where the VIP Play, FuzeBox.ai, and Loop.tv engineering and product teams are active daily. This is not a community Slack with occasional announcements — it is where the teams coordinate their actual work. You will have direct access to professionals building AI-powered fan products, video generation pipelines, and agentic content systems at production scale. Ask questions, share ideas, get feedback on your work in real time.
-
-### Workshops and Seminars
-
-Active contributors receive ongoing invitations to virtual workshops and seminars hosted by VIP Play, FuzeBox.ai, and guest experts. Topics include AI product development, content generation architecture, sports technology, and emerging tools and techniques. These are not recorded webinars — they are interactive working sessions designed for builders.
-
-### Internship and Co-op Pipeline
-
-Winners receive priority consideration for internship and co-op positions at VIP Play and FuzeBox.ai across AI product development, engineering, AI marketing, and sports technology. This is not a vague "we'll keep you in mind." Your submission is your application — the judges evaluating your work are the same people who make hiring decisions.
-
-### Your Work Gets Visibility
-
-Winning submissions are featured in VIP Play and FuzeBox.ai company communications and social media, with full credit. Your character or technical work gets showcased to an audience of industry professionals, investors, and sports technology leaders. Character prize winners receive a dedicated showcase presentation to the VIP Play leadership team.
-
-### The Open Source Community
-
-A Discord server is available to all participants — not just winners — along with the VIP Play and FuzeBox.ai team members who are active there. Find the invite link at [github.com/jacobvip/hackduke-superfan](https://github.com/jacobvip/hackduke-superfan) or stop by our table at the event.
-
-The repository stays live and supported after March 29. This is not a hackathon project that gets archived on Sunday night. VIP Play will continue to maintain the infrastructure, cover API costs, and review contributions. New characters, new features, new technical amplifications — the project is designed to grow with its contributors. The students who keep building after the event are the ones we want to work with long-term.
+The open source repo stays live and supported after the competition. Contributors are welcome to keep building. The goal is a community-developed fan platform — not a one-weekend project.
 
 ---
 

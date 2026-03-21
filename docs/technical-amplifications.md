@@ -8,7 +8,7 @@ These are starting points, not requirements. The character is the product — co
 
 ## 1. K-ville Tenting Simulator
 
-K-ville's tenting tradition — with its Black/Blue/White phases, random line monitor checks, and grace rules — is one of the most gamifiable fan rituals in college sports. You could build a persistent multiplayer simulation tied to the real game calendar, where fans register a tent and must check in at random intervals or lose their spot. Trent Pole could narrate the experience with voice messages, taunting people who miss checks. The existing Supabase backend and ElevenLabs voice pipeline would support this without needing the video pipeline at all.
+K-ville's tenting tradition — with its Black/Blue/White phases, random line monitor checks, and grace rules — is one of the most gamifiable fan rituals in college sports. You could build a persistent multiplayer simulation tied to the real game calendar, where fans register a tent and must check in at random intervals or lose their spot. Trent Pole could narrate the experience with voice messages, taunting people who miss checks.
 
 ---
 
