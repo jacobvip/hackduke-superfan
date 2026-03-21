@@ -1,21 +1,21 @@
 # HackDuke Superfan Project
 
-**AI-powered college sports fan video generator — built by students, for students**
+**AI-powered college sports superfan platform — built by students, for students**
 
-Create hilarious, AI-generated hype videos featuring over-the-top superfan characters for any college sports team. Pick a character, find a trending sports story, and let AI generate a fully produced video — complete with scripts, scene-by-scene video generation, and voice acting.
+Create AI-driven superfan characters that engage across every fan vertical — social media content, hype videos, live game commentary, interactive chatbots, rap battles, and more. Pick a character, find a trending sports story, and let AI bring the superfan to life across formats.
 
 <!-- Screenshot goes here -->
 
 ## How It Works
 
-1. **Pick a character** — Choose an existing superfan persona or create your own (e.g., Cameron Phantom for Duke, Franklin Street Frank for UNC)
+1. **Pick a character** — Choose an existing superfan persona or create your own (e.g., Trent Pole for Duke, Franklin Street Frank for UNC)
 2. **Find a story** — Search for a trending college sports story or enter your own topic
 3. **Generate a script** — AI writes a multi-scene script in your character's voice
-4. **Generate video scenes** — Each scene is generated as a video clip using AI video generation
+4. **Produce content** — Generate videos, audio clips, social posts, or interactive experiences
 5. **Review & approve** — Watch each scene, approve it or request a redo with feedback
-6. **Stitch into final video** — Approved scenes are combined into a polished final video
+6. **Publish across verticals** — Distribute content across social media, chat platforms, and more
 
-The platform also supports **rap battles** — pick two rival characters and have them go head-to-head in an AI-generated rap battle video.
+The platform also supports **rap battles** — pick two rival characters and have them go head-to-head in an AI-generated rap battle.
 
 ## Architecture
 
@@ -25,7 +25,7 @@ The platform also supports **rap battles** — pick two rival characters and hav
 | UI | shadcn/ui + Tailwind CSS + Radix UI |
 | Backend | Supabase (PostgreSQL + Edge Functions in Deno) |
 | Scripts | OpenAI GPT-4o |
-| Video Generation | KIE.AI / Veo3 |
+| Content Generation | KIE.AI / Veo3 |
 | Voice | ElevenLabs |
 | Video Stitching | Railway (FFmpeg server) |
 | State Management | TanStack React Query |
@@ -58,7 +58,7 @@ npm run dev
 
 The app opens at [http://localhost:8080](http://localhost:8080).
 
-> **Note:** Edge functions (video generation, script creation, etc.) are deployed separately by the project maintainers. You do not need to run them locally — they are hosted on Supabase and called by the frontend automatically.
+> **Note:** Edge functions (content generation, script creation, etc.) are deployed separately by the project maintainers. You do not need to run them locally — they are hosted on Supabase and called by the frontend automatically.
 
 ## Project Structure
 
@@ -84,7 +84,7 @@ hackduke-superfan/
 
 ## Characters
 
-Characters are the heart of this project. Each character is a superfan persona for a specific school, defined by markdown files that control their personality, on-camera look, dialogue style, and content strategy.
+Characters are the heart of this project. Each character is a superfan persona for a specific school, defined by markdown files that control their personality, visual identity, voice, and content strategy across all engagement verticals.
 
 See [characters/README.md](characters/README.md) for full details on how characters work and how to create your own.
 
@@ -93,14 +93,14 @@ See [characters/README.md](characters/README.md) for full details on how charact
 We welcome contributions from everyone. There are three main ways to get involved:
 
 1. **Create Characters** — Design new superfan personas for any college team
-2. **Improve Prompts & Workflows** — Make the AI-generated scripts and videos better
-3. **Build Features** — Add UI improvements, new tools, or fix bugs
+2. **Improve Prompts & Workflows** — Make the AI-generated content better across all formats
+3. **Build Features** — Add new fan engagement verticals, UI improvements, tools, or fix bugs
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for full contribution guidelines and how to submit a pull request.
 
 ## Sponsorship
 
-This project is sponsored by [VIP Play Inc.](https://vipplayinc.com), who covers API costs and infrastructure (hosting, video generation, AI services). Students contribute code, characters, and creative direction.
+This project is sponsored by [VIP Play Inc.](https://vipplayinc.com), who covers API costs and infrastructure (hosting, content generation, AI services). Students contribute code, characters, and creative direction.
 
 ## License
 
@@ -108,4 +108,4 @@ This project is sponsored by [VIP Play Inc.](https://vipplayinc.com), who covers
 
 ---
 
-Built at HackDuke 2026. Not affiliated with Duke University.
+Built at HackDuke 2026. This is an independent fan project — not affiliated with, endorsed by, or sponsored by any university.

@@ -16,18 +16,18 @@
 
 ### Official Duke Athletics Fan Infrastructure
 
-**Iron Dukes** — Duke's official athletics booster organization (goduke.com/sports/iron-dukes).
+**Iron Dukes** — The athletics booster organization at Duke (goduke.com/sports/iron-dukes).
 - Membership starts at $120/year
 - Basketball season tickets require $8,000+/year Stadium Level donation
 - Members get Champions Club access at Cameron Indoor Stadium
 - Primary fundraising arm for Duke Athletics
 
-**Cameron Crazies (Official Student Section)** — goduke.com/crazies is the official student fan page.
+**Cameron Crazies (Student Section)** — goduke.com/crazies is the student fan page.
 - The name "Cameron Crazies" is a registered trademark of Duke University (see Section 2)
 - Duke's student section is widely considered the most intense and organized in college basketball
 - Students self-govern through line monitors and the tenting system
 
-**GoDuke.com** — Duke's official athletics website, run by the athletics department. News, schedules, rosters, tickets, and recruiting information for all Duke sports.
+**GoDuke.com** — The Duke athletics website. News, schedules, rosters, tickets, and recruiting information for all Duke sports.
 
 ### Krzyzewskiville (K-ville) — The Tenting Tradition
 
@@ -111,7 +111,7 @@ Duke University actively registers and enforces trademarks related to its athlet
 
 ### Duke's Enforcement Posture
 
-Duke University is an aggressive trademark enforcer:
+Duke University actively enforces its trademarks:
 - **136 trademark oppositions and cancellation proceedings** filed between 2015-2018, which was 39% more than peer institutions combined during the same period
 - **September 2025 lawsuit** against 78 sellers of counterfeit Duke merchandise
 - Duke has a dedicated Office of Licensing & Trademarks that monitors unauthorized use
@@ -173,7 +173,7 @@ The HackDuke Superfan project has natural community-building advantages:
 
 - **Low barrier to entry:** Creating a character requires no code — just four markdown/JSON files
 - **School pride as motivation:** Every university's students want to see their school represented
-- **Viral content potential:** AI-generated superfan videos are inherently shareable
+- **Viral content potential:** AI-generated superfan content is inherently shareable
 - **Cross-school expansion:** Every new school is a new community of potential contributors
 - **Rivalry system:** Rap battles between schools create natural engagement loops
 
@@ -183,10 +183,10 @@ A repeatable 90-minute workshop format for university hackathons and tech meetup
 
 | Time | Activity | Details |
 |------|----------|---------|
-| 0-15 min | **Demo** | Show Trent Pole and Franklin Street Frank videos. Show a rap battle. Hook the audience. |
+| 0-15 min | **Demo** | Show Trent Pole and Franklin Street Frank content. Show a rap battle. Hook the audience. |
 | 15-35 min | **How Characters Work** | Walk through soul.md, scene-rules.md, workflow.md, and traits.json. Explain what each file controls. |
 | 35-65 min | **Build Your Character** | Participants research their school's fan culture (using this document's methodology) and create all four character files. |
-| 65-80 min | **Generate a Test Video** | Use the platform to generate a short video with each participant's character. |
+| 65-80 min | **Generate Test Content** | Use the platform to generate content with each participant's character. |
 | 80-90 min | **Submit a PR** | Walk through forking, branching, and submitting a PR to the repo. First open-source contribution for many students. |
 
 **Workshop materials should live in the repo** in a `workshops/` folder containing:
@@ -222,7 +222,7 @@ A structured progression from first-time hackathon participant to ongoing collab
 **Tier 4 — Intern / Collaborator**
 - Per the existing challenge description: "Top performers will be invited to continue working with VIP Play after the hackathon"
 - Formalized internship or collaboration opportunity
-- Work on core platform features (edge functions, video pipeline, new AI integrations)
+- Work on core platform features (edge functions, content pipeline, new AI integrations)
 
 **Precedents:** This pipeline mirrors successful models like Harvard HSIL Hackathon's post-hackathon Venture Incubation Program and the APRU Tech Policy Hackathon's post-hackathon mentorship/internship pipeline.
 
@@ -243,7 +243,7 @@ A structured progression from first-time hackathon participant to ongoing collab
 
 3. **Create a PR template** that includes:
    - Character name and school
-   - Character video link (if applicable)
+   - Character demo link (if applicable)
    - Checklist: all 4 files included, disclaimer present, tested locally
 
 4. **Tag existing issues with `good-first-issue`** to signal contribution opportunities
@@ -257,7 +257,7 @@ A structured progression from first-time hackathon participant to ongoing collab
    - Updated automatically on merge to main
 
 6. **Character Showcase** — A `gallery/` section in the README or a dedicated page featuring:
-   - Best community-created characters with video links
+   - Best community-created characters with demo links
    - Creator credit and GitHub profile links
    - "Character of the Month" highlight
 
@@ -299,7 +299,7 @@ The project's **CONTRIBUTING.md** is already solid with three clear contribution
 | Addition | Purpose |
 |----------|---------|
 | Issue templates | Lower the barrier to proposing characters and reporting bugs |
-| PR template with video link field | Ensure character submissions include a demo |
+| PR template with demo link field | Ensure character submissions include a demo |
 | CI validation for character files | Automated quality checks on character PRs |
 | `HALL_OF_FAME.md` | Recognize top contributors and hackathon winners |
 | TEMPLATE disclaimer addition | Ensure all new characters include non-affiliation language |
@@ -317,4 +317,4 @@ The project's **CONTRIBUTING.md** is already solid with three clear contribution
 
 ---
 
-*This document is part of the HackDuke Superfan project. Not affiliated with, endorsed by, or sponsored by Duke University.*
+*This document is part of the HackDuke Superfan project. This is an independent fan project — not affiliated with, endorsed by, or sponsored by any university.*

@@ -2,7 +2,7 @@
 
 <!--
   Scene rules control HOW your character's videos are filmed and paced.
-  These settings are passed to the video generation engine and script planner.
+  These settings are passed to the content generation engine and script planner.
 
   Start with the defaults below unless you have a specific reason to change them.
 -->
@@ -10,7 +10,7 @@
 ## Engine Settings
 
 <!--
-  engine: which video generation model to use (veo3 is the default)
+  engine: which content generation model to use (veo3 is the default)
   segment_duration: how long each scene clip should be
 -->
 

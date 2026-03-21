@@ -3,7 +3,7 @@
 <!--
   The soul document defines WHO your character is. This is the most important
   file in your character definition. Everything here shapes how the AI writes
-  dialogue and generates video for this character.
+  dialogue and generates content for this character across all formats.
 
   Write in vivid, specific language. The more detail you provide, the more
   distinct and consistent your character will be across videos.
@@ -28,7 +28,7 @@
 
 <!--
   Describe exactly what this character looks like on screen. This text is
-  sent directly to the video generation engine, so be concrete and visual.
+  sent directly to the content generation engine, so be concrete and visual.
 
   Include: clothing, accessories, face paint or makeup, body language,
   physical build, hair, and any signature props.

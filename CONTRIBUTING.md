@@ -22,7 +22,7 @@ A complete character submission includes:
 
 ### 2. Improve Prompts & Workflows
 
-The quality of generated videos depends heavily on the prompts sent to GPT-4o (for scripts) and Veo3 (for video). If you have ideas for better prompts, scene structures, or content formulas:
+The quality of generated content depends heavily on the prompts sent to GPT-4o (for scripts) and the content generation engines. If you have ideas for better prompts, scene structures, or content formulas:
 
 - Look at existing character files for inspiration
 - Experiment with different prompt styles in your character definitions
@@ -80,7 +80,7 @@ As a contributor, you do not need to worry about:
 - **API keys and costs** — VIP Play covers all API usage (OpenAI, KIE.AI, ElevenLabs, etc.)
 - **Deployment and hosting** — The app is deployed and managed by project maintainers
 - **Edge function deployment** — Supabase Edge Functions are deployed separately
-- **Video generation infrastructure** — The video pipeline runs on managed services
+- **Content generation infrastructure** — The content pipeline runs on managed services
 - **Database administration** — Schema changes are reviewed and applied by maintainers
 
 Focus on what matters: characters, prompts, and features.
