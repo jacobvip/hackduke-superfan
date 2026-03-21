@@ -84,11 +84,11 @@ These are the cultural reference points that make Duke fan content feel authenti
 
 | Fan Culture Element | Project Integration Point |
 |---|---|
-| K-ville tenting rituals | Content pillars for Cameron Phantom scripts — "I've been in line since September" |
-| Cheer sheet tradition | Cameron Phantom's encyclopedic knowledge of opponents |
+| K-ville tenting rituals | Content pillars for Trent Pole scripts — "I've been in line since September" |
+| Cheer sheet tradition | Trent Pole's encyclopedic knowledge of opponents |
 | Fan blog ecosystem | Story sources for the `perplexity-fetch-stories` and `story-ideas` edge functions |
 | Reddit communities | Data source for the `extract-fan-community` edge function (already scrapes Reddit) |
-| Rivalry intensity | Rap battle system between Cameron Phantom and Franklin Street Frank |
+| Rivalry intensity | Rap battle system between Trent Pole and Franklin Street Frank |
 | Cameron Indoor atmosphere | Scene-setting details in `scene-rules.md` — the arena, the noise, the proximity |
 
 ---
@@ -124,8 +124,8 @@ This means the project should take trademark compliance seriously, even as a non
 The project is already well-positioned:
 
 1. **README.md disclaimer:** "This is an unofficial fan project. Not affiliated with, endorsed by, or sponsored by Duke University."
-2. **Original character names:** "The Cameron Phantom" and "Franklin Street Frank" are original creations, not trademarked terms used as character names.
-3. **Cameron Phantom's soul.md** explicitly states: "NOT affiliated with Duke University in any official capacity."
+2. **Original character names:** "The Trent Pole" and "Franklin Street Frank" are original creations, not trademarked terms used as character names.
+3. **Trent Pole's soul.md** explicitly states: "NOT affiliated with Duke University in any official capacity."
 4. **Non-commercial context:** This is a hackathon/educational project, which strengthens fair use arguments.
 
 ### Safe Practices — What You CAN Do
@@ -147,7 +147,7 @@ The project is already well-positioned:
 
 | Do NOT | Do Instead |
 |--------|------------|
-| Name a character "The Cameron Crazy" or "Cameron Crazie" | Use original names like "The Cameron Phantom" |
+| Name a character "The Cameron Crazy" or "Cameron Crazie" | Use original names like "The Trent Pole" |
 | Use "Cameron Crazies" as a product/project name or branding | Use "HackDuke Superfan" as the project name |
 | Reproduce the Blue Devil mascot logo | Create original character visual designs |
 | Use Duke logos on project materials | Use original project branding |
@@ -183,7 +183,7 @@ A repeatable 90-minute workshop format for university hackathons and tech meetup
 
 | Time | Activity | Details |
 |------|----------|---------|
-| 0-15 min | **Demo** | Show Cameron Phantom and Franklin Street Frank videos. Show a rap battle. Hook the audience. |
+| 0-15 min | **Demo** | Show Trent Pole and Franklin Street Frank videos. Show a rap battle. Hook the audience. |
 | 15-35 min | **How Characters Work** | Walk through soul.md, scene-rules.md, workflow.md, and traits.json. Explain what each file controls. |
 | 35-65 min | **Build Your Character** | Participants research their school's fan culture (using this document's methodology) and create all four character files. |
 | 65-80 min | **Generate a Test Video** | Use the platform to generate a short video with each participant's character. |
