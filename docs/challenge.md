@@ -167,11 +167,35 @@ Technical amplification submissions are judged on automation and efficiency, int
 
 ---
 
-## The Community
+## What You Get Beyond the Prize Money
 
-A Discord server will be made available to all participants and ongoing contributors. VIP Play and FuzeBox.ai team members are active there. Find the invite link at [github.com/jacobvip/hackduke-superfan](https://github.com/jacobvip/hackduke-superfan) or stop by our table at the event.
+The cash prizes are real, but they are the smallest part of what winners walk away with. We are offering what most hackathon sponsors do not — an ongoing relationship with professionals who are building this exact technology for a living.
 
-The open source repo stays live and supported after the competition. Contributors are welcome to keep building. The goal is a community-developed fan platform — not a one-weekend project.
+### Mentorship Program
+
+Every technical category winner is enrolled in the VIP Play & FuzeBox.ai mentorship program. This is not a one-time call. It is a recurring commitment: monthly one-on-one or small-group sessions with a VIP Play or FuzeBox.ai team member, tailored to the winner's interests — AI product development, agentic workflow architecture, sports technology, go-to-market strategy, or whatever direction you want to take your work. These sessions continue for as long as you stay active and engaged.
+
+### Direct Access to Working Teams
+
+Winners join the VIP Play contributor Slack, where the VIP Play, FuzeBox.ai, and Loop.tv engineering and product teams are active daily. This is not a community Slack with occasional announcements — it is where the teams coordinate their actual work. You will have direct access to professionals building AI-powered fan products, video generation pipelines, and agentic content systems at production scale. Ask questions, share ideas, get feedback on your work in real time.
+
+### Workshops and Seminars
+
+Active contributors receive ongoing invitations to virtual workshops and seminars hosted by VIP Play, FuzeBox.ai, and guest experts. Topics include AI product development, content generation architecture, sports technology, and emerging tools and techniques. These are not recorded webinars — they are interactive working sessions designed for builders.
+
+### Internship and Co-op Pipeline
+
+Winners receive priority consideration for internship and co-op positions at VIP Play and FuzeBox.ai across AI product development, engineering, AI marketing, and sports technology. This is not a vague "we'll keep you in mind." Your submission is your application — the judges evaluating your work are the same people who make hiring decisions.
+
+### Your Work Gets Visibility
+
+Winning submissions are featured in VIP Play and FuzeBox.ai company communications and social media, with full credit. Your character or technical work gets showcased to an audience of industry professionals, investors, and sports technology leaders. Character prize winners receive a dedicated showcase presentation to the VIP Play leadership team.
+
+### The Open Source Community
+
+A Discord server is available to all participants — not just winners — along with the VIP Play and FuzeBox.ai team members who are active there. Find the invite link at [github.com/jacobvip/hackduke-superfan](https://github.com/jacobvip/hackduke-superfan) or stop by our table at the event.
+
+The repository stays live and supported after March 29. This is not a hackathon project that gets archived on Sunday night. VIP Play will continue to maintain the infrastructure, cover API costs, and review contributions. New characters, new features, new technical amplifications — the project is designed to grow with its contributors. The students who keep building after the event are the ones we want to work with long-term.
 
 ---
 
